@@ -4,12 +4,12 @@ function longestCommonSubstring(strs) {
     }
 
     let result = "";
-    let word = strs[0];
+    const word = strs[0];
 
     for (let i = 0; i < word.length; i++) {
-        for (let j = i + 1; j <= word.length; j++) {
+        for (let j = i + 2; j <= word.length; j++) {
 
-            let part = word.slice(i, j);
+            const part = word.slice(i, j);
             let found = true;
 
             for (let k = 1; k < strs.length; k++) {
@@ -19,7 +19,7 @@ function longestCommonSubstring(strs) {
                 }
             }
 
-            if (found && part.length >= 2 && part.length > result.length) {
+            if (found && part.length > result.length) {
                 result = part;
             }
         }

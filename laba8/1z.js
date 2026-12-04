@@ -21,4 +21,5 @@ function pickPropArray(arr, prop) {
 
 const result = pickPropArray(students, 'name')
 
+
 console.log(result) 
